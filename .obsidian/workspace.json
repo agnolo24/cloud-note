@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MCA/SEM1/DAA/BLOCK 1/unit-2.md",
+                "file": "MCA/SEM1/DAA/BLOCK 2/Unit - 5.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -22,7 +22,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "unit-2"
+              "title": "Unit - 5"
             }
           }
         ]
@@ -120,7 +120,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "MCA/SEM1/DAA/BLOCK 1/unit-2.md",
+                "file": "MCA/SEM1/DAA/BLOCK 2/Unit - 5.md",
                 "collapseAll": false,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -139,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "MCA/SEM1/DAA/BLOCK 1/unit-2.md",
+                "file": "MCA/SEM1/DAA/BLOCK 2/Unit - 5.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -182,7 +182,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "MCA/SEM1/DAA/BLOCK 1/unit-2.md",
+                "file": "MCA/SEM1/DAA/BLOCK 2/Unit - 5.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -212,12 +212,12 @@
   },
   "active": "1377a873d351a57d",
   "lastOpenFiles": [
-    "MCA/SEM1/DAA/BLOCK 1/unit-4.md",
-    "MCA/SEM1/DAA/BLOCK 1/unit -1.md",
-    "MCA/SEM1/DAA/BLOCK 2/Unit - 5.md",
     "Empty Document",
+    "MCA/SEM1/DAA/BLOCK 1/unit -1.md",
     "MCA/SEM1/DAA/BLOCK 1/unit-2.md",
+    "MCA/SEM1/DAA/BLOCK 2/Unit - 5.md",
     "MCA/Pasted image 20261104222356.png",
+    "MCA/SEM1/DAA/BLOCK 1/unit-4.md",
     "MCA/SEM1/DISCRETE MATHS/BLOCK 1/UNIT 1 PROPOSITIONAL CALCULUS.md",
     "MCA/SEM1/DAA/BLOCK 1/unit-3.md",
     "README.md",
