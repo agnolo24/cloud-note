@@ -4,17 +4,42 @@
     "type": "split",
     "children": [
       {
-        "id": "8f8b7c4a6e9505c8",
+        "id": "46e450e31b25aea7",
         "type": "tabs",
+        "dimension": 67.31543624161074,
         "children": [
           {
-            "id": "9758b424f93e60d2",
+            "id": "1377a873d351a57d",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "MCA/SEM1/DAA/BLOCK 1/unit-2.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "unit-2"
+            }
+          }
+        ]
+      },
+      {
+        "id": "eb9b2438129054a8",
+        "type": "tabs",
+        "dimension": 32.68456375838926,
+        "children": [
+          {
+            "id": "444e30244b698fa8",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -79,7 +104,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 429.65625
   },
   "right": {
     "id": "dbddaa4ea6c7daa3",
@@ -95,8 +120,9 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "MCA/SEM1/DAA/BLOCK 1/unit-2.md",
                 "collapseAll": false,
-                "extraContext": false,
+                "extraContext": true,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
@@ -113,6 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "MCA/SEM1/DAA/BLOCK 1/unit-2.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -155,19 +182,21 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "MCA/SEM1/DAA/BLOCK 1/unit-2.md",
                 "followCursor": false,
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
               "title": "Outline"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
+    "width": 711.49609375,
     "collapsed": true
   },
   "left-ribbon": {
@@ -181,6 +210,26 @@
       "bases:Create new base": false
     }
   },
-  "active": "9758b424f93e60d2",
-  "lastOpenFiles": []
+  "active": "1377a873d351a57d",
+  "lastOpenFiles": [
+    "MCA/SEM1/DAA/BLOCK 1/unit-4.md",
+    "MCA/SEM1/DAA/BLOCK 1/unit -1.md",
+    "MCA/SEM1/DAA/BLOCK 2/Unit - 5.md",
+    "Empty Document",
+    "MCA/SEM1/DAA/BLOCK 1/unit-2.md",
+    "MCA/Pasted image 20261104222356.png",
+    "MCA/SEM1/DISCRETE MATHS/BLOCK 1/UNIT 1 PROPOSITIONAL CALCULUS.md",
+    "MCA/SEM1/DAA/BLOCK 1/unit-3.md",
+    "README.md",
+    "MCA/Pasted image 20261104221923.png",
+    "nextjs/readme.md",
+    "drizzle-postgres-nestjs-connection-and-setup-basic-drizzil/note.md",
+    "django/readme.md",
+    "AI Engineer Core Track - LLM Engineering, RAG, QLoRA, Agents/section 1, build your first LLM product.md",
+    "Complete A.I. & Machine Learning, Data Science Bootcamp/section 1 - introduction.md",
+    "AI Engineer Core Track - LLM Engineering, RAG, QLoRA, Agents",
+    "Complete A.I. & Machine Learning, Data Science Bootcamp",
+    "MCA/SEM1/DISCRETE MATHS/BLOCK 1/Unit 2 Methods Of Proof.md",
+    "MCA/SEM1/DISCRETE MATHS/BLOCK 1/note.md"
+  ]
 }
