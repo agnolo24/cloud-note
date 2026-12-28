@@ -17,7 +17,7 @@ An algorithm is **not** programming language code. It is a sequence of computati
 4. **Effectiveness**: Every step must be basic, feasible, and essential
 5. **Finiteness**: An algorithm should be terminate after a finite number of steps
 
-
+ 
 **Desirable Characteristics**
 In addition to the 5 essential properties, a well-designed algorithm should be:
 

@@ -53,3 +53,13 @@ steps followed in this section:
 1. point the current directory to the cloned repo
 2. did `uv sync` (since the cloned project already init the project it will sync with the packages in the 'pyproject.toml', to know more learn the documentation of the uv..)
 
+# 8. Day 1 - Setting Up Your OpenAI API Key and Environment Variables
+
+- creating and open-ai and creating the API key
+- adding the api key to the `.env`
+
+
+# 9. Day 1 - Installing Cursor Extensions and Setting Up Your Jupyter Notebook
+
+- installing the python extension in the cursor
+- installing the jupiter extensions in cursor from the microsoft 
